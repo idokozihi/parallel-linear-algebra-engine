@@ -1,0 +1,28 @@
+# Maven build output
+target/
+dependency-reduced-pom.xml
+
+# IDE settings
+.idea/
+.vscode/
+*.iml
+
+# Generated outputs
+script_output/
+my_out*.json
+out.json
+
+# Submission archives
+*.zip
+
+# Personal study notes
+README.txt
+מסקנות מקריאת העבודה*
+משמעות הפונקציות ומימושן*
+תשובות לשאלות בעפ עבודה 2*
+
+# Course-provided tester
+Tester/
+
+# Generated example outputs
+Examples/out*.json
